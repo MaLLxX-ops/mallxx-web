@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Admin Prototype - MaLLxX Web Studio</title>
+  <meta name="robots" content="noindex, nofollow">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: var(--bg-secondary); min-height: 100vh; display:flex; flex-direction:column;">
+
+  <!-- Elegant Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">MaLLxX<span> Web Studio</span></div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header scrolled">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        MaLLxX <span>Web Studio</span><span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html#beranda" class="nav-link">Beranda</a></li>
+        <li><a href="index.html#layanan" class="nav-link">Layanan</a></li>
+        <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="index.html#harga" class="nav-link">Harga</a></li>
+        <li><a href="cek-pesanan.html" class="nav-link">Cek Pesanan</a></li>
+        <li><a href="admin.html" class="nav-link active">Admin Panel</a></li>
+        <li><a href="index.html#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <button class="menu-toggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-cta">
+        <a href="cek-pesanan.html" class="btn btn-secondary">
+          🔍 Cek Pesanan
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Admin Area Container -->
+  <main style="flex:1; padding: 120px 0 80px 0;">
+    <div class="container">
+      
+      <div class="mb-4">
+        <span class="badge" style="background: rgba(17, 24, 39, 0.05); color: var(--text-primary); border-color: var(--border-color);">PROTOTYPE MODE</span>
+        <h1 style="font-size:2.2rem; margin-top:8px;">Dashboard Admin</h1>
+        <p style="color:var(--text-secondary);">
+          Kelola data status pengerjaan project, update progress, dan ubah status pengiriman secara real-time (tersimpan di LocalStorage).
+        </p>
+      </div>
+
+      <!-- Admin Grid layout -->
+      <div class="admin-container">
+        
+        <!-- Left: Form to Add/Edit -->
+        <div class="admin-sidebar glass-panel">
+          <h3 id="admin-form-title" style="font-size: 1.25rem; margin-bottom: 20px;">Tambah Pesanan Baru</h3>
+          
+          <form id="admin-order-form">
+            <div class="form-group mb-4">
+              <label for="admin-code" class="form-label">Kode Pesanan *</label>
+              <div style="display:flex; gap:8px;">
+                <input type="text" id="admin-code" class="form-control" placeholder="MLX-2026-XXX" required style="text-transform: uppercase;">
+                <button type="button" id="btn-auto-code" class="btn btn-secondary" style="padding: 10px 14px; font-size:0.85rem;" title="Generate Kode Otomatis">Auto</button>
+              </div>
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-name" class="form-label">Nama Klien / Perusahaan *</label>
+              <input type="text" id="admin-name" class="form-control" placeholder="Contoh: SMA Negeri 1" required>
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-type" class="form-label">Jenis Website / Project *</label>
+              <input type="text" id="admin-type" class="form-control" placeholder="Contoh: Website Sekolah" required>
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-whatsapp" class="form-label">Nomor WhatsApp Klien</label>
+              <input type="text" id="admin-whatsapp" class="form-control" placeholder="Contoh: 0821xxxxxxxx">
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-email" class="form-label">Email Klien</label>
+              <input type="email" id="admin-email" class="form-control" placeholder="Contoh: info@client.com">
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-budget" class="form-label">Budget Project</label>
+              <input type="text" id="admin-budget" class="form-control" placeholder="Contoh: Rp2.500.000">
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-deadline" class="form-label">Estimasi Deadline</label>
+              <input type="text" id="admin-deadline" class="form-control" placeholder="Contoh: 14 Hari">
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-status" class="form-label">Status Pengerjaan *</label>
+              <select id="admin-status" class="form-control" required>
+                <option value="🟡 Menunggu">🟡 Menunggu</option>
+                <option value="🟠 Analisis">🟠 Analisis</option>
+                <option value="🔵 Sedang Dikerjakan">🔵 Sedang Dikerjakan</option>
+                <option value="🟣 Review">🟣 Review</option>
+                <option value="🟢 Revisi">🟢 Revisi</option>
+                <option value="✅ Selesai">✅ Selesai</option>
+              </select>
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-progress" class="form-label">Progress Pengerjaan (%) *</label>
+              <input type="number" id="admin-progress" class="form-control" min="0" max="100" placeholder="0" required>
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-estimate" class="form-label">Estimasi Selesai (Tanggal)</label>
+              <input type="text" id="admin-estimate" class="form-control" placeholder="Contoh: 24 Juli 2026">
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-developer" class="form-label">Developer Penanggung Jawab</label>
+              <input type="text" id="admin-developer" class="form-control" placeholder="Contoh: MaLLxX Dev Team">
+            </div>
+
+            <div class="form-group mb-4">
+              <label for="admin-notes" class="form-label">Catatan / Update Pengerjaan</label>
+              <textarea id="admin-notes" class="form-control" placeholder="Berikan catatan rinci mengenai progress pengerjaan..." style="min-height:80px;"></textarea>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <button type="submit" class="btn btn-primary w-full">Simpan Pesanan</button>
+              <button type="button" id="btn-cancel-edit" class="btn btn-secondary w-full" style="display:none; background:var(--accent-danger); color:#FFFFFF; border-color:var(--accent-danger);">Batal Edit</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right: Active Orders List -->
+        <div class="admin-main glass-panel">
+          <div class="admin-header-actions">
+            <h3 style="font-size: 1.25rem;">Daftar Pesanan Terdaftar</h3>
+            <span style="font-size: 0.85rem; color:var(--text-muted);">Data bersumber dari LocalStorage browser Anda.</span>
+          </div>
+
+          <!-- Orders Container list -->
+          <div id="admin-orders-list" class="admin-orders-list"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border-top:none; padding-top:0;">
+      <div class="copyright">
+        &copy; 2026 MaLLxX Web Studio. All rights reserved.
+      </div>
+      <div class="footer-socials" style="font-size: 0.85rem; display:flex; gap:20px;">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

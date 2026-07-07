@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>MaLLxX Web Studio - Jasa Pembuatan Website Profesional</title>
+  <meta name="description" content="Membangun Website Profesional untuk Bisnis, Sekolah, Organisasi, dan Perusahaan. Jasa pembuatan website murah, cepat, responsif, modern, dan SEO Friendly.">
+  <meta name="keywords" content="jasa website, pembuat website profesional, web development indonesia, website sekolah, website UMKM, landing page murah, company profile, mallxx web studio">
+  <meta name="author" content="MaLLxX Web Studio">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mallxx-webstudio.com/">
+  <meta property="og:title" content="MaLLxX Web Studio - Jasa Pembuatan Website Profesional">
+  <meta property="og:description" content="Membangun Website Profesional untuk Bisnis, Sekolah, Organisasi, dan Perusahaan. Jasa pembuatan website murah, cepat, responsif, modern, dan SEO Friendly.">
+  <meta property="og:image" content="https://mallxx-webstudio.com/assets/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://mallxx-webstudio.com/">
+  <meta property="twitter:title" content="MaLLxX Web Studio - Jasa Pembuatan Website Profesional">
+  <meta property="twitter:description" content="Membangun Website Profesional untuk Bisnis, Sekolah, Organisasi, dan Perusahaan. Jasa pembuatan website murah, cepat, responsif, modern, dan SEO Friendly.">
+  <meta property="twitter:image" content="https://mallxx-webstudio.com/assets/og-image.jpg">
+
+  <!-- Fonts & Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "MaLLxX Web Studio",
+    "image": "https://mallxx-webstudio.com/assets/og-image.jpg",
+    "@id": "https://mallxx-webstudio.com/#website",
+    "url": "https://mallxx-webstudio.com/",
+    "telephone": "+6282163240141",
+    "priceRange": "IDR 750,000 - 4,000,000+",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Indonesia",
+      "addressLocality": "Jakarta",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    "sameAs": [
+      "https://mallxx-ops.github.io/mallxx-website/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Elegant Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">MaLLxX<span> Web Studio</span></div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#beranda" class="logo">
+        MaLLxX <span>Web Studio</span><span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+        <li><a href="#layanan" class="nav-link">Layanan</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#harga" class="nav-link">Harga</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="cek-pesanan.html" class="nav-link">Cek Pesanan</a></li>
+        <li><a href="#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <button class="menu-toggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-cta">
+        <a href="https://wa.me/6282163240141?text=Halo%20MaLLxX%20Web%20Studio%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20website." target="_blank" class="btn btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.403.002 9.803-4.394 9.806-9.799.002-2.618-1.01-5.078-2.854-6.924C16.379 2.036 13.924 1.017 12 1.017 6.597 1.017 2.197 5.414 2.195 10.82c-.001 1.558.423 3.084 1.232 4.437l-.978 3.57 3.659-.959zM17.472 14.382c-.3-.149-1.777-.875-2.053-.974-.276-.1-.476-.149-.676.15-.2.299-.775.974-.95 1.174-.175.2-.35.224-.65.074-3-.15-4.498-1.425-5.698-2.625-1.2-1.2-1.825-2.5-1.999-2.8-.175-.3-.02-.463.13-.613.135-.134.3-.349.45-.524.15-.175.2-.299.3-.499.1-.2.05-.375-.025-.524-.075-.15-.676-1.624-.925-2.224-.244-.589-.493-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.024-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.224 5.11 4.525.714.31 1.272.496 1.71.635.717.227 1.369.195 1.884.118.574-.085 1.777-.726 2.027-1.427.25-.7.25-1.3.175-1.427-.075-.127-.275-.201-.575-.352z"/></svg>
+          Hubungi WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="beranda" class="hero-section">
+    <div class="grid-pattern"></div>
+    <div class="bg-blur-circle c1"></div>
+    <div class="bg-blur-circle c2"></div>
+    
+    <div class="container hero-grid">
+      <div class="hero-content reveal-left">
+        <span class="badge">
+          <span style="width: 6px; height: 6px; background: var(--accent); border-radius: 50%;"></span>
+          MaLLxX Web Studio
+        </span>
+        <h1 class="hero-title">
+          Website Profesional yang <span>Meningkatkan Kepercayaan</span> Bisnis Anda
+        </h1>
+        <p class="hero-desc">
+          Kami membantu membuat website modern, cepat, responsif, SEO Friendly, dan profesional untuk berbagai kebutuhan bisnis maupun organisasi.
+        </p>
+        <div class="hero-actions">
+          <a href="#layanan" class="btn btn-primary">Lihat Layanan</a>
+          <a href="https://wa.me/6282163240141?text=Halo%20MaLLxX%20Web%20Studio%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20website." target="_blank" class="btn btn-whatsapp">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.403.002 9.803-4.394 9.806-9.799.002-2.618-1.01-5.078-2.854-6.924C16.379 2.036 13.924 1.017 12 1.017 6.597 1.017 2.197 5.414 2.195 10.82c-.001 1.558.423 3.084 1.232 4.437l-.978 3.57 3.659-.959zM17.472 14.382c-.3-.149-1.777-.875-2.053-.974-.276-.1-.476-.149-.676.15-.2.299-.775.974-.95 1.174-.175.2-.35.224-.65.074-3-.15-4.498-1.425-5.698-2.625-1.2-1.2-1.825-2.5-1.999-2.8-.175-.3-.02-.463.13-.613.135-.134.3-.349.45-.524.15-.175.2-.299.3-.499.1-.2.05-.375-.025-.524-.075-.15-.676-1.624-.925-2.224-.244-.589-.493-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.024-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.224 5.11 4.525.714.31 1.272.496 1.71.635.717.227 1.369.195 1.884.118.574-.085 1.777-.726 2.027-1.427.25-.7.25-1.3.175-1.427-.075-.127-.275-.201-.575-.352z"/></svg>
+            Hubungi WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-right">
+        <div class="visual-canvas">
+          <!-- Glassmorphism Floating UI Cards -->
+          <div class="floating-ui-card f1 glass-panel">
+            <div class="ui-element">
+              <div class="ui-icon-box">⚡</div>
+              <div>
+                <h4 style="font-size:0.95rem; margin:0;">Super Cepat</h4>
+                <p style="font-size:0.8rem; margin:0; color:var(--text-muted);">Optimalisasi performa</p>
+              </div>
+            </div>
+            <div class="ui-bar-graph">
+              <div class="ui-bar-fill" style="width: 98%;"></div>
+            </div>
+            <span style="font-size:0.75rem; color:var(--accent); font-weight:700; display:block; margin-top:6px; text-align:right;">Lighthouse 98%</span>
+          </div>
+
+          <div class="floating-ui-card f2 glass-panel">
+            <div class="ui-element">
+              <div class="ui-icon-box">🔒</div>
+              <div>
+                <h4 style="font-size:0.95rem; margin:0;">Keamanan SSL</h4>
+                <p style="font-size:0.8rem; margin:0; color:var(--text-muted);">Enkripsi HTTPS penuh</p>
+              </div>
+            </div>
+            <span style="font-size:0.75rem; color:var(--accent-success); font-weight:700; display:inline-flex; align-items:center; gap:4px; margin-top:8px;">
+              <span style="width:6px; height:6px; background:var(--accent-success); border-radius:50%;"></span> Terlindungi
+            </span>
+          </div>
+
+          <div class="floating-ui-card f3 glass-panel">
+            <div class="ui-element">
+              <div class="ui-icon-box">📊</div>
+              <div>
+                <h4 style="font-size:0.95rem; margin:0;">SEO Optimized</h4>
+                <p style="font-size:0.8rem; margin:0; color:var(--text-muted);">Peringkat Google</p>
+              </div>
+            </div>
+            <div class="ui-bar-graph">
+              <div class="ui-bar-fill" style="width: 100%; background:var(--accent-success);"></div>
+            </div>
+            <span style="font-size:0.75rem; color:var(--accent-success); font-weight:700; display:block; margin-top:6px; text-align:right;">100% Score</span>
+          </div>
+
+          <!-- Abstract center circle vector shape -->
+          <svg width="280" height="280" viewBox="0 0 200 200" fill="none" style="position:absolute; z-index:2;">
+            <circle cx="100" cy="100" r="80" stroke="rgba(37, 99, 253, 0.15)" stroke-width="2" stroke-dasharray="8 6" />
+            <circle cx="100" cy="100" r="60" stroke="rgba(37, 99, 253, 0.25)" stroke-width="1.5" />
+            <circle cx="100" cy="100" r="40" fill="rgba(37, 99, 253, 0.05)" />
+            <path d="M70 100 C 70 80, 130 80, 130 100 C 130 120, 70 120, 70 100" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layanan Section -->
+  <section id="layanan" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Layanan Kami</span>
+        <h2 class="section-title">Solusi Web Profesional untuk Berbagai Sektor</h2>
+        <p class="section-desc">
+          Kami mendesain dan mengembangkan website khusus yang dirancang untuk memenuhi target audiens serta kebutuhan spesifik bisnis atau institusi Anda.
+        </p>
+      </div>
+
+      <div class="layanan-grid">
+        <!-- Card 1: Sekolah -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">🏫</div>
+          <h3 class="layanan-card-title">Website Sekolah</h3>
+          <p class="layanan-card-desc">Portal informasi akademik, PPDB online, profil sekolah, dan integrasi administrasi guru/siswa.</p>
+        </div>
+        <!-- Card 2: Perusahaan -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">🏢</div>
+          <h3 class="layanan-card-title">Website Perusahaan</h3>
+          <p class="layanan-card-desc">Company profile elegan dengan arsitektur terstruktur untuk memperkenalkan branding & visi korporat.</p>
+        </div>
+        <!-- Card 3: UMKM -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">🛍️</div>
+          <h3 class="layanan-card-title">Website UMKM</h3>
+          <p class="layanan-card-desc">Menampilkan produk unggulan secara rapi dengan navigasi order langsung via WhatsApp untuk penjualan cepat.</p>
+        </div>
+        <!-- Card 4: Landing Page -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">🎯</div>
+          <h3 class="layanan-card-title">Landing Page</h3>
+          <p class="layanan-card-desc">Satu halaman fokus tinggi promosi produk/jasa yang dikonversi untuk memaksimalkan prospek klien baru.</p>
+        </div>
+        <!-- Card 5: Company Profile -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">👔</div>
+          <h3 class="layanan-card-title">Company Profile</h3>
+          <p class="layanan-card-desc">Meningkatkan kredibilitas organisasi maupun firma Anda lewat desain visual premium kelas dunia.</p>
+        </div>
+        <!-- Card 6: Website Portfolio -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">🎨</div>
+          <h3 class="layanan-card-title">Website Portfolio</h3>
+          <p class="layanan-card-desc">Galeri pameran hasil karya seni, fotografi, desain, atau karir personal secara interaktif.</p>
+        </div>
+        <!-- Card 7: Website Event -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">📅</div>
+          <h3 class="layanan-card-title">Website Event</h3>
+          <p class="layanan-card-desc">Halaman pendaftaran acara, detail jadwal pembicara, tiket elektronik, dan integrasi maps.</p>
+        </div>
+        <!-- Card 8: Website Organisasi -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">🤝</div>
+          <h3 class="layanan-card-title">Website Organisasi</h3>
+          <p class="layanan-card-desc">Portal komunitas, informasi donasi, dokumentasi kegiatan sosial, serta agenda kerja bersama.</p>
+        </div>
+        <!-- Card 9: Website Cafe -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">☕</div>
+          <h3 class="layanan-card-title">Website Cafe</h3>
+          <p class="layanan-card-desc">Katalog menu interaktif, peta lokasi, review pelanggan, dan galeri suasana interior kafe Anda.</p>
+        </div>
+        <!-- Card 10: Website Hotel -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">🏨</div>
+          <h3 class="layanan-card-title">Website Hotel</h3>
+          <p class="layanan-card-desc">Pameran kamar eksklusif, daftar fasilitas, rating, dan form reservasi booking WhatsApp langsung.</p>
+        </div>
+        <!-- Card 11: Website Custom -->
+        <div class="layanan-card glass-card reveal">
+          <div class="layanan-icon">⚙️</div>
+          <h3 class="layanan-card-title">Website Custom</h3>
+          <p class="layanan-card-desc">Solusi sistem manajemen data, ERP mikro, integrasi API eksternal sesuai rancangan kebutuhan Anda.</p>
+        </div>
+      </div>
+      
+      <!-- Roblox Service Section -->
+      <div class="roblox-section glass-panel reveal mt-4" style="background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(241,245,249,0.9) 100%);">
+        <div class="bg-blur-circle c3"></div>
+        <div class="roblox-grid">
+          <div>
+            <div class="roblox-logo">
+              <div class="roblox-icon-square"></div>
+              Butuh Pembuatan Game Roblox?
+            </div>
+            <p class="roblox-desc">
+              Kami juga menyediakan jasa pembuatan game Roblox, sistem custom, map, scripting, upload musik, dan berbagai kebutuhan development Roblox untuk menunjang project impian Anda.
+            </p>
+          </div>
+          <div class="roblox-actions" style="text-align: right;">
+            <a href="https://mallxx-ops.github.io/mallxx-website/" target="_blank" class="btn btn-primary" style="background:#111827;">
+              Lihat Website Roblox
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Harga & Paket Section -->
+  <section id="harga" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Daftar Harga</span>
+        <h2 class="section-title">Investasi Transparan untuk Hasil Maksimal</h2>
+        <p class="section-desc">
+          Tanpa biaya tersembunyi. Pilih paket yang sesuai dengan skala bisnis Anda atau hubungi kami untuk kustomisasi khusus.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- 1. Landing Page -->
+        <div class="pricing-card glass-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Landing Page</h3>
+            <div class="pricing-price">Mulai Rp750.000<span>/project</span></div>
+          </div>
+          <ul class="pricing-list">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> 1 Halaman Fokus Tinggi</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Integrasi WhatsApp & Form</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Desain Responsif & Premium</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Free Domain & Hosting 1 Th</li>
+          </ul>
+          <a href="#kontak" class="btn btn-secondary text-center w-full">Pilih Paket</a>
+        </div>
+
+        <!-- 2. Website UMKM -->
+        <div class="pricing-card glass-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Website UMKM</h3>
+            <div class="pricing-price">Mulai Rp1.500.000<span>/project</span></div>
+          </div>
+          <ul class="pricing-list">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Up to 5 Halaman Utama</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Galeri Katalog Produk</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Direct Chat WA Checkout</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Setup Google Maps & SEO</li>
+          </ul>
+          <a href="#kontak" class="btn btn-secondary text-center w-full">Pilih Paket</a>
+        </div>
+
+        <!-- 3. Company Profile (Best Seller) -->
+        <div class="pricing-card glass-card premium-glow reveal">
+          <div style="position:absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--accent); color: #FFFFFF; font-size: 0.75rem; font-weight:800; padding: 4px 12px; border-radius: var(--radius-full); text-transform:uppercase; letter-spacing:0.05em;">Paling Populer</div>
+          <div class="pricing-header">
+            <h3 class="pricing-name">Company Profile</h3>
+            <div class="pricing-price">Mulai Rp2.000.000<span>/project</span></div>
+          </div>
+          <ul class="pricing-list">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Desain Elegant / Luxury</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Up to 8 Halaman Statis</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Blog Artikel / Berita</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Integrasi Akun Bisnis & Sosmed</li>
+          </ul>
+          <a href="#kontak" class="btn btn-primary text-center w-full">Pilih Paket</a>
+        </div>
+
+        <!-- 4. Website Sekolah -->
+        <div class="pricing-card glass-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Website Sekolah</h3>
+            <div class="pricing-price">Mulai Rp2.500.000<span>/project</span></div>
+          </div>
+          <ul class="pricing-list">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Desain Professional Corporate</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Database Guru & PPDB</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Halaman Berita & Galeri</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Domain .SCH.ID & Hosting 1 Th</li>
+          </ul>
+          <a href="#kontak" class="btn btn-secondary text-center w-full">Pilih Paket</a>
+        </div>
+
+        <!-- 5. Website Perusahaan -->
+        <div class="pricing-card glass-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Website Perusahaan</h3>
+            <div class="pricing-price">Mulai Rp3.500.000<span>/project</span></div>
+          </div>
+          <ul class="pricing-list">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Full Multi-Page Premium</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Desain Custom Framer-like</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Integrasi Karir & Karousel</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> VPS Starter & Premium SSL</li>
+          </ul>
+          <a href="#kontak" class="btn btn-secondary text-center w-full">Pilih Paket</a>
+        </div>
+
+        <!-- 6. Website Toko Online -->
+        <div class="pricing-card glass-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Website Toko Online</h3>
+            <div class="pricing-price">Mulai Rp4.000.000<span>/project</span></div>
+          </div>
+          <ul class="pricing-list">
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Sistem Keranjang Belanja</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Manajemen Stok Produk</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Payment Gateway (Midtrans)</li>
+            <li><svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg> Kalkulator Ongkir Otomatis</li>
+          </ul>
+          <a href="#kontak" class="btn btn-secondary text-center w-full">Pilih Paket</a>
+        </div>
+
+        <!-- 7. Website Custom -->
+        <div class="pricing-card glass-card reveal" style="grid-column: 1 / -1; max-width: 500px; margin: 0 auto;">
+          <div class="pricing-header text-center">
+            <h3 class="pricing-name">Website Custom / Sistem Khusus</h3>
+            <div class="pricing-price" style="justify-content: center;">Hubungi Kami</div>
+            <p style="font-size:0.9rem; color:var(--text-secondary); margin-top:8px;">Butuh web portal kustom, ERP micro, integrasi CRM, atau sistem database terdistribusi?</p>
+          </div>
+          <a href="https://wa.me/6282163240141?text=Halo%20MaLLxX%20Web%20Studio%2C%20saya%20tertarik%20dengan%20layanan%20Website%20Custom." target="_blank" class="btn btn-whatsapp text-center w-full">
+            Diskusi Kebutuhan Anda
+          </a>
+        </div>
+
+        <p class="pricing-note">
+          * Harga dapat berubah sesuai fitur dan tingkat kesulitan project. Semua paket bergaransi error/bug selama 3 bulan.
+        </p>
+      </div>
+
+      <!-- Estimasi Waktu Pengerjaan -->
+      <div class="reveal mt-4">
+        <h3 class="text-center" style="font-size: 1.6rem; margin-top: 60px; margin-bottom: 20px;">Estimasi Waktu Pengerjaan</h3>
+        <div class="estimasi-grid">
+          <div class="estimasi-card glass-panel">
+            <div class="estimasi-icon">🎯</div>
+            <h4 class="estimasi-title">Landing Page</h4>
+            <span class="estimasi-time">3–5 Hari</span>
+          </div>
+          <div class="estimasi-card glass-panel">
+            <div class="estimasi-icon">🛍️</div>
+            <h4 class="estimasi-title">Website UMKM</h4>
+            <span class="estimasi-time">5–10 Hari</span>
+          </div>
+          <div class="estimasi-card glass-panel">
+            <div class="estimasi-icon">🏫</div>
+            <h4 class="estimasi-title">Website Sekolah</h4>
+            <span class="estimasi-time">7–14 Hari</span>
+          </div>
+          <div class="estimasi-card glass-panel">
+            <div class="estimasi-icon">🏢</div>
+            <h4 class="estimasi-title">Website Perusahaan</h4>
+            <span class="estimasi-time">14–30 Hari</span>
+          </div>
+          <div class="estimasi-card glass-panel">
+            <div class="estimasi-icon">⚙️</div>
+            <h4 class="estimasi-title">Website Custom</h4>
+            <span class="estimasi-time" style="font-size:1.15rem;">Menyesuaikan</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Perbandingan Fitur Paket (Basic, Standard, Premium) -->
+      <div class="reveal">
+        <h3 class="text-center" style="font-size: 1.6rem; margin-top: 60px; margin-bottom: 25px;">Tabel Perbandingan Fitur Paket</h3>
+        <div class="table-container">
+          <table class="paket-table">
+            <thead>
+              <tr>
+                <th>Fitur</th>
+                <th>Basic (Landing Page)</th>
+                <th>Standard (UMKM/Company)</th>
+                <th>Premium (Custom/E-Commerce)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="feature-name">Domain Gratis (.com / .id)</td>
+                <td><span class="check-icon">✓</span> 1 Tahun</td>
+                <td><span class="check-icon">✓</span> 1 Tahun</td>
+                <td><span class="check-icon">✓</span> 1 Tahun</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Kapasitas Hosting / Server</td>
+                <td>500 MB (Shared)</td>
+                <td>2 GB (SSD Premium)</td>
+                <td>Unmetered / VPS Starter</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Jumlah Halaman</td>
+                <td>1 Halaman</td>
+                <td>Up to 8 Halaman</td>
+                <td>Unlimited</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Desain UI/UX Custom</td>
+                <td>Template Pilihan</td>
+                <td>Semi-Custom Elegant</td>
+                <td>Full Custom (Figma Mockup)</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Integrasi Pembayaran / Checkout</td>
+                <td><span class="cross-icon">✗</span> WhatsApp Direct Only</td>
+                <td><span class="check-icon">✓</span> Keranjang WA</td>
+                <td><span class="check-icon">✓</span> Payment Gateway Otomatis</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Security (SSL HTTPS)</td>
+                <td><span class="check-icon">✓</span> Ya</td>
+                <td><span class="check-icon">✓</span> Ya</td>
+                <td><span class="check-icon">✓</span> Ya</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Optimasi SEO On-Page</td>
+                <td>Standard</td>
+                <td>Premium</td>
+                <td>Advanced (Schema & Meta Tag)</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Revisi Desain</td>
+                <td>2 Kali</td>
+                <td>5 Kali</td>
+                <td>Sepuasnya (Fase Kritis)</td>
+              </tr>
+              <tr>
+                <td class="feature-name">Support Maintenance</td>
+                <td>1 Bulan</td>
+                <td>3 Bulan</td>
+                <td>6 Bulan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Karya Terbaru</span>
+        <h2 class="section-title">Hasil Project Unggulan Klien Kami</h2>
+        <p class="section-desc">
+          Setiap project dikerjakan dari nol dengan fokus estetika, performa, serta kenyamanan akses pengunjung.
+        </p>
+      </div>
+
+      <div class="portfolio-tabs reveal">
+        <button class="portfolio-tab-btn active" data-filter="all">Semua</button>
+        <button class="portfolio-tab-btn" data-filter="sekolah">Sekolah</button>
+        <button class="portfolio-tab-btn" data-filter="umkm">UMKM</button>
+        <button class="portfolio-tab-btn" data-filter="corporate">Corporate</button>
+        <button class="portfolio-tab-btn" data-filter="custom">Custom</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Project 1 -->
+        <div class="portfolio-card glass-card reveal" data-category="sekolah">
+          <div class="portfolio-top">
+            <span class="portfolio-status done">✅ Selesai</span>
+            <span class="portfolio-date">Mei 2026</span>
+          </div>
+          <div class="portfolio-main">
+            <span class="portfolio-category">Sekolah</span>
+            <h3 class="portfolio-name">Portal Akademik SMA Nusa</h3>
+            <p class="portfolio-desc">Website interaktif portal berita sekolah resmi dengan sistem manajemen pengumuman dinamis dan form PPDB online terenkripsi.</p>
+          </div>
+          <div class="portfolio-tech">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JS ES6</span>
+            <span>Local Database</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="portfolio-card glass-card reveal" data-category="umkm">
+          <div class="portfolio-top">
+            <span class="portfolio-status done">✅ Selesai</span>
+            <span class="portfolio-date">Juni 2026</span>
+          </div>
+          <div class="portfolio-main">
+            <span class="portfolio-category">UMKM</span>
+            <h3 class="portfolio-name">Butik Luxury Craft</h3>
+            <p class="portfolio-desc">Catalog online minimalis dengan detail produk pop-up, checkout langsung ke WhatsApp CS, dan layout grid super premium.</p>
+          </div>
+          <div class="portfolio-tech">
+            <span>Vanilla JS</span>
+            <span>Glassmorphism</span>
+            <span>Direct WA</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="portfolio-card glass-card reveal" data-category="corporate">
+          <div class="portfolio-top">
+            <span class="portfolio-status done">✅ Selesai</span>
+            <span class="portfolio-date">Maret 2026</span>
+          </div>
+          <div class="portfolio-main">
+            <span class="portfolio-category">Corporate</span>
+            <h3 class="portfolio-name">Firma Hukum Antariksa</h3>
+            <p class="portfolio-desc">Website profil elegan dengan tata letak minimalis luxury. Fitur penjadwalan konsultasi klien terintegrasi kalender otomatis.</p>
+          </div>
+          <div class="portfolio-tech">
+            <span>Vite</span>
+            <span>Tailwind Config</span>
+            <span>CSS Grid</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="portfolio-card glass-card reveal" data-category="custom">
+          <div class="portfolio-top">
+            <span class="portfolio-status progress">🔵 Dikerjakan</span>
+            <span class="portfolio-date">Juli 2026</span>
+          </div>
+          <div class="portfolio-main">
+            <span class="portfolio-category">Custom</span>
+            <h3 class="portfolio-name">Dashboard ERP Kopi Kita</h3>
+            <p class="portfolio-desc">Aplikasi internal mini untuk memantau rantai pasok stok biji kopi, absensi karyawan, dan rekap keuangan bulanan kafe.</p>
+          </div>
+          <div class="portfolio-tech">
+            <span>NodeJS</span>
+            <span>LocalStorage API</span>
+            <span>ChartsJS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Form Section -->
+  <section id="kontak" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Hubungi Kami</span>
+        <h2 class="section-title">Mari Bangun Website Profesional Anda</h2>
+        <p class="section-desc">
+          Kirimkan gambaran project impian Anda di bawah ini. Kami akan memproses estimasi biaya dan memanggil Anda di WhatsApp.
+        </p>
+      </div>
+
+      <div class="form-container glass-panel reveal">
+        <form id="project-request-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="form-name" class="form-label">Nama Lengkap *</label>
+              <input type="text" id="form-name" class="form-control" placeholder="Contoh: Budi Santoso" required>
+            </div>
+            <div class="form-group">
+              <label for="form-whatsapp" class="form-label">Nomor WhatsApp *</label>
+              <input type="tel" id="form-whatsapp" class="form-control" placeholder="Contoh: 0821xxxxxxxx" required>
+            </div>
+          </div>
+
+          <div class="form-grid mt-4">
+            <div class="form-group">
+              <label for="form-email" class="form-label">Alamat Email</label>
+              <input type="email" id="form-email" class="form-control" placeholder="Contoh: budi@gmail.com">
+            </div>
+            <div class="form-group">
+              <label for="form-type" class="form-label">Jenis Website *</label>
+              <select id="form-type" class="form-control" required>
+                <option value="" disabled selected>Pilih jenis website...</option>
+                <option value="Landing Page">Landing Page</option>
+                <option value="Website UMKM">Website UMKM</option>
+                <option value="Website Sekolah">Website Sekolah</option>
+                <option value="Company Profile">Company Profile</option>
+                <option value="Website Perusahaan">Website Perusahaan</option>
+                <option value="Website Toko Online">Website Toko Online</option>
+                <option value="Website Custom">Website Custom / Sistem Khusus</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid mt-4">
+            <div class="form-group">
+              <label for="form-budget" class="form-label">Estimasi Budget (Rp)</label>
+              <input type="text" id="form-budget" class="form-control" placeholder="Contoh: Rp2.000.000">
+            </div>
+            <div class="form-group">
+              <label for="form-deadline" class="form-label">Estimasi Waktu Pengerjaan (Hari)</label>
+              <input type="number" id="form-deadline" class="form-control" placeholder="Contoh: 10" min="1">
+            </div>
+          </div>
+
+          <div class="form-grid full-width mt-4">
+            <div class="form-group">
+              <label for="form-desc" class="form-label">Deskripsi Project Singkat</label>
+              <textarea id="form-desc" class="form-control" placeholder="Ceritakan fitur-fitur website yang Anda inginkan..."></textarea>
+            </div>
+          </div>
+
+          <div class="form-grid full-width mt-4">
+            <div class="form-group">
+              <label class="form-label">Lampiran Dokumen / Referensi</label>
+              <div class="file-upload-wrapper">
+                <input type="file" class="file-upload-input" id="form-file">
+                <div class="file-upload-text">
+                  📁 Drag & drop file referensi Anda di sini, atau <span>Pilih File</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 text-center">
+            <button type="submit" class="btn btn-primary" style="padding: 14px 40px; font-size:1.05rem;">
+              Kirim Project Request
+            </button>
+          </div>
+        </form>
+        
+        <div id="form-status-message"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Accordion) -->
+  <section id="faq" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Pertanyaan Umum</span>
+        <h2 class="section-title">Mungkin Ada yang Ingin Anda Tanyakan</h2>
+        <p class="section-desc">
+          Kami merangkum jawaban dari beberapa pertanyaan penting yang sering diajukan calon klien kami.
+        </p>
+      </div>
+
+      <div class="faq-accordion reveal">
+        <!-- FAQ 1 -->
+        <div class="faq-item glass-card">
+          <button class="faq-trigger">
+            Apakah harga pembuatan website sudah termasuk domain dan hosting?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Ya, semua paket pembuatan website di MaLLxX Web Studio (mulai paket Basic Rp750.000) sudah mendapat gratis Domain (.com / .id / .sch.id) serta Cloud Hosting Premium selama 1 tahun penuh. Anda tidak perlu membayar sewa hosting terpisah di tahun pertama.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item glass-card">
+          <button class="faq-trigger">
+            Berapa lama proses pengerjaan website sampai online?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Durasi pembuatan bergantung pada tingkat kesulitan dan kelengkapan konten. Umumnya, Landing Page memakan waktu 3-5 hari kerja, Website UMKM 5-10 hari kerja, dan Company Profile / Website Sekolah memakan waktu 7-14 hari kerja setelah penyerahan materi tertulis dan gambar referensi.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item glass-card">
+          <button class="faq-trigger">
+            Bagaimana sistem pembayaran project di MaLLxX Web Studio?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Sistem pembayaran kami menggunakan Down Payment (DP) sebesar 50% di awal sebelum pengerjaan project dimulai. Sisa pelunasan sebesar 50% dibayarkan setelah seluruh website selesai di-review dan siap dihubungkan ke domain utama Anda.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item glass-card">
+          <button class="faq-trigger">
+            Apakah website buatan MaLLxX Web Studio mudah dikelola sendiri?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Ya, tentu saja. Setiap website kami lengkapi dengan panduan pengelolaan ringkas atau panel admin (dashboard CMS) yang ramah pengguna. Anda dapat dengan mudah memperbarui teks, produk, gambar, atau postingan berita baru secara mandiri tanpa coding.
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item glass-card">
+          <button class="faq-trigger">
+            Apakah website dioptimalkan untuk SEO dan Responsive di HP?
+            <span class="faq-icon"></span>
+          </button>
+          <div class="faq-content">
+            <div class="faq-content-inner">
+              Tentu. Kami menerapkan teknik SEO On-Page standard seperti meta tag, struktur heading yang teratur, optimalisasi kecepatan loading gambar, serta tata letak yang 100% responsif agar website terlihat elegan saat dibuka di Android, iPhone, Tablet, maupun PC Desktop.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section text-center" style="background: linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);">
+    <div class="container reveal">
+      <h2 style="font-size:2.4rem; margin-bottom:16px;">Siap Memulai Project Website Anda?</h2>
+      <p style="max-width:580px; margin: 0 auto 32px auto; color:var(--text-secondary);">Konsultasikan kebutuhan Anda sekarang juga secara gratis melalui WhatsApp chat. Kami siap melayani pembuatan web terbaik untuk kemajuan bisnis Anda.</p>
+      <a href="https://wa.me/6282163240141?text=Halo%20MaLLxX%20Web%20Studio%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20website." target="_blank" class="btn btn-whatsapp" style="padding:14px 40px; font-size:1.05rem;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.403.002 9.803-4.394 9.806-9.799.002-2.618-1.01-5.078-2.854-6.924C16.379 2.036 13.924 1.017 12 1.017 6.597 1.017 2.197 5.414 2.195 10.82c-.001 1.558.423 3.084 1.232 4.437l-.978 3.57 3.659-.959zM17.472 14.382c-.3-.149-1.777-.875-2.053-.974-.276-.1-.476-.149-.676.15-.2.299-.775.974-.95 1.174-.175.2-.35.224-.65.074-3-.15-4.498-1.425-5.698-2.625-1.2-1.2-1.825-2.5-1.999-2.8-.175-.3-.02-.463.13-.613.135-.134.3-.349.45-.524.15-.175.2-.299.3-.499.1-.2.05-.375-.025-.524-.075-.15-.676-1.624-.925-2.224-.244-.589-.493-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.024-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.224 5.11 4.525.714.31 1.272.496 1.71.635.717.227 1.369.195 1.884.118.574-.085 1.777-.726 2.027-1.427.25-.7.25-1.3.175-1.427-.075-.127-.275-.201-.575-.352z"/></svg>
+        Hubungi WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#beranda" class="logo">
+          MaLLxX <span>Web Studio</span><span class="logo-dot"></span>
+        </a>
+        <p class="footer-text">
+          Penyedia jasa pembuatan website profesional, handal, modern, dan berkecepatan tinggi untuk menunjang kemajuan bisnis digital Indonesia.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Menu Utama</h4>
+        <ul class="footer-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#harga">Harga</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Layanan Khusus</h4>
+        <ul class="footer-links">
+          <li><a href="cek-pesanan.html">Cek Status Pesanan</a></li>
+          <li><a href="admin.html">Panel Admin (Prototype)</a></li>
+          <li><a href="https://mallxx-ops.github.io/mallxx-website/" target="_blank">Jasa Game Roblox</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Hubungi Kami</h4>
+        <ul class="footer-links" style="font-size:0.95rem; color:var(--text-secondary);">
+          <li>📞 WhatsApp: <a href="https://wa.me/6282163240141" target="_blank" style="color:var(--accent); font-weight:600;">082163240141</a></li>
+          <li>📍 Indonesia</li>
+          <li>✉️ support@mallxx-webstudio.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="copyright">
+        &copy; 2026 MaLLxX Web Studio. All rights reserved.
+      </div>
+      <div class="footer-socials" style="font-size: 0.85rem; display:flex; gap:20px;">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

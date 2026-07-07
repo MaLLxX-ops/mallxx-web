@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cek Status Pesanan - MaLLxX Web Studio</title>
+  <meta name="description" content="Cek status pengerjaan website Anda secara real-time di MaLLxX Web Studio. Masukkan kode pesanan Anda untuk melihat progress development.">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="display: flex; flex-direction: column; min-height: 100vh;">
+
+  <!-- Elegant Loading Screen -->
+  <div id="loading-screen">
+    <div class="loader-logo">MaLLxX<span> Web Studio</span></div>
+    <div class="loader-bar">
+      <div class="loader-progress"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header scrolled">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        MaLLxX <span>Web Studio</span><span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html#beranda" class="nav-link">Beranda</a></li>
+        <li><a href="index.html#layanan" class="nav-link">Layanan</a></li>
+        <li><a href="index.html#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="index.html#harga" class="nav-link">Harga</a></li>
+        <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+        <li><a href="cek-pesanan.html" class="nav-link active">Cek Pesanan</a></li>
+        <li><a href="index.html#kontak" class="nav-link">Kontak</a></li>
+      </ul>
+
+      <button class="menu-toggle" aria-label="Buka Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-cta">
+        <a href="https://wa.me/6282163240141?text=Halo%20MaLLxX%20Web%20Studio%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20website." target="_blank" class="btn btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.403.002 9.803-4.394 9.806-9.799.002-2.618-1.01-5.078-2.854-6.924C16.379 2.036 13.924 1.017 12 1.017 6.597 1.017 2.197 5.414 2.195 10.82c-.001 1.558.423 3.084 1.232 4.437l-.978 3.57 3.659-.959zM17.472 14.382c-.3-.149-1.777-.875-2.053-.974-.276-.1-.476-.149-.676.15-.2.299-.775.974-.95 1.174-.175.2-.35.224-.65.074-3-.15-4.498-1.425-5.698-2.625-1.2-1.2-1.825-2.5-1.999-2.8-.175-.3-.02-.463.13-.613.135-.134.3-.349.45-.524.15-.175.2-.299.3-.499.1-.2.05-.375-.025-.524-.075-.15-.676-1.624-.925-2.224-.244-.589-.493-.51-.676-.52-.175-.01-.375-.01-.575-.01-.2 0-.525.075-.8.375-.275.3-1.05 1.024-1.05 2.5 0 1.475 1.075 2.9 1.225 3.1.15.2 2.11 3.224 5.11 4.525.714.31 1.272.496 1.71.635.717.227 1.369.195 1.884.118.574-.085 1.777-.726 2.027-1.427.25-.7.25-1.3.175-1.427-.075-.127-.275-.201-.575-.352z"/></svg>
+          Hubungi WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content -->
+  <main style="flex: 1; padding: 120px 0 80px 0; background: var(--bg-secondary);">
+    <div class="container" style="max-width:800px;">
+      
+      <div class="text-center mb-4">
+        <h1 style="font-size:2.4rem; margin-bottom:12px;">Cek Status Pesanan</h1>
+        <p style="color:var(--text-secondary); max-width:560px; margin:0 auto;">
+          Pantau sejauh mana perkembangan pembuatan website Anda secara transparan.
+        </p>
+      </div>
+
+      <!-- Checker Box Form -->
+      <div class="checker-box glass-panel reveal active">
+        <label for="search-order-input" style="font-weight:600; font-size:1.05rem; display:block; text-align:left; margin-bottom:8px;">Masukkan Kode Pesanan Anda</label>
+        <div class="search-group">
+          <input type="text" id="search-order-input" class="form-control" placeholder="Contoh: MLX-2026-001" style="text-transform: uppercase;">
+          <button id="search-order-btn" class="btn btn-primary">Periksa Status</button>
+        </div>
+        <p style="font-size:0.85rem; color:var(--text-muted); text-align:left; margin-top:8px;">
+          * Kode pesanan didapatkan saat mengajukan project request atau dari admin MaLLxX Web Studio.
+        </p>
+      </div>
+
+      <!-- Results Container -->
+      <div id="order-result-container"></div>
+
+      <!-- Guide Card / Sample Codes Info -->
+      <div class="glass-card mt-4 reveal active" style="padding: 24px; border-radius: var(--radius-md);">
+        <h4 style="margin-bottom:12px; font-size:1.05rem;">💡 Butuh Contoh Kode untuk Mencoba?</h4>
+        <p style="font-size:0.9rem; margin-bottom:12px; color:var(--text-secondary);">
+          Gunakan salah satu kode demo berikut di kolom pencarian di atas:
+        </p>
+        <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:8px; font-size:0.9rem;">
+          <li>⚡ <strong>MLX-2026-001</strong> - Status Selesai (100% Progress)</li>
+          <li>⚡ <strong>MLX-2026-002</strong> - Status Sedang Dikerjakan (65% Progress)</li>
+          <li>⚡ <strong>MLX-2026-003</strong> - Status Review Klien (90% Progress)</li>
+        </ul>
+        <p style="font-size:0.85rem; margin-top:12px; color:var(--text-muted);">
+          Anda juga dapat mencoba mengisi form di <a href="index.html#kontak" style="color:var(--accent); font-weight:600;">Halaman Utama</a> untuk men-generate kode baru secara otomatis!
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border-top:none; padding-top:0;">
+      <div class="copyright">
+        &copy; 2026 MaLLxX Web Studio. All rights reserved.
+      </div>
+      <div class="footer-socials" style="font-size: 0.85rem; display:flex; gap:20px;">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>
